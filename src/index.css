@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+}
+
+:root {
+  --bg-color: #050301;
+  --card-bg: rgba(20, 15, 12, 0.6);
+  --text-primary: #F5E6D3;
+  --text-secondary: #A89B8C;
+  --accent: #D4AF37; /* Gold */
+  --glass-surface: rgba(212, 175, 55, 0.05);
+  --glass-border: rgba(212, 175, 55, 0.15);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 10% 80%, rgba(138, 43, 226, 0.08) 0%, transparent 40%);
+  background-attachment: fixed;
+}
+
+.hardware-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.status-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.data-value {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.radial-track {
+  border: 1px dashed var(--text-secondary);
+  border-radius: 50%;
+}
+
+.is-recording .trigger-icon {
+  background-color: var(--accent);
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+.serif-title {
+  font-family: var(--font-serif);
+}
+
+.glass-pill {
+  background: var(--glass-surface);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 9999px;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(to right, #F5E6D3, #D4AF37, #F5E6D3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

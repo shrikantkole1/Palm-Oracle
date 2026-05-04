@@ -1,0 +1,7 @@
+{
+  "name": "Palm Oracle",
+  "description": "A production-level AI-powered palm reading application using computer vision and machine learning to analyze palm lines and provide astrology-style predictions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
